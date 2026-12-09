@@ -1,6 +1,8 @@
 # BQe-CNN Python research prototype
 
 This is an independently implemented architecture **inspired by the published schematic**; it is not a faithful weight-for-weight reproduction of the original MATLAB model. Exact MATLAB layer configurations, weights, augmentation, splits and annotation protocols are not provided by the screenshots.
+Published manuscript is located here: https://doi.org/10.1093/ijfood/vvag010. Serfa Juan et al. 2026. AI-based bread quality assessment using image processing techniques and developed BQe-CNN.
+Representative dataset is located here: https://doi.org/10.15482/USDA.ADC/29251832. Serfa Juan et al. 2026. Data and Code From: AI-based bread quality assessment using image processing techniques and the developed BQe-CNN. Ag Data Commons Dataset. 
 
 ## Install on Windows
 ```
